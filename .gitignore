@@ -1,0 +1,42 @@
+# 构建产物
+build/
+*.o
+*.obj
+*.a
+
+# 本地二进制和压缩包
+*.dll
+*.exe
+*.lib
+*.pdb
+*.zip
+*.7z
+*.rar
+
+# 本地分析资料和工具
+/dump/
+/injector/
+/注入器/
+/dump.cs
+/il2cpp.h
+/script.json
+/stringliteral.json
+DummyDll/
+
+# 日志
+*.log
+
+# 本地配置（模板放的是 mod.ini.example）
+mod.ini
+.env
+.env.*
+
+# 编辑器 / 系统
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+Thumbs.db
+desktop.ini
+.DS_Store
