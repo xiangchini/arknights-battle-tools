@@ -1,6 +1,8 @@
 # Arknights Battle Tools
 
-面向《明日方舟》Windows x64 IL2CPP 客户端的战斗调试面板。项目使用 C++17 和 Dear ImGui，在支持的客户端中显示关卡单位，并提供运行时属性和攻击范围编辑。项目与游戏官方无关。
+《明日方舟》Windows 战斗调试面板｜点选敌人或干员，实时查看血量、调整属性、在地图上移动单位，还能逐格自定义干员攻击范围。基于 Mr-Courage 的 IL2CPP 模板扩展。
+
+项目使用 C++17 和 Dear ImGui，面向 Windows x64 IL2CPP 客户端。项目与游戏官方无关。[上游项目](https://github.com/Mr-Courage/il2cpp-mod-template)
 
 - 标记敌人和我方干员，显示敌人实时生命值，点击单位查看战斗属性。
 - 编辑生命值、防御和法抗，输入坐标或选点移动单位，将敌人切换为友方。
